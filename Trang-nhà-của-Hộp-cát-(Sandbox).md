@@ -1,0 +1,1 @@
+Đây là wiki mà, ai viết gì cũng được phải ko nhỉ?!
